@@ -1,0 +1,56 @@
+name: Daily prospective validation
+
+on:
+  schedule:
+    # 00:25 and 00:55 Asia/Shanghai = 16:25 and 16:55 UTC on the previous day.
+    - cron: "25 16 * * *"
+    - cron: "55 16 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/daily.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lhc-prospective-daily
+  cancel-in-progress: false
+
+jobs:
+  settle-and-register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch, validate, settle and register
+        id: update
+        continue-on-error: true
+        run: python prospective/run_daily.py
+
+      - name: Commit the append-only ledger and dashboard
+        if: always() && steps.update.outcome != 'skipped'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add prospective/ docs/
+          if git diff --cached --quiet; then
+            echo "No ledger changes to commit."
+          else
+            git commit -m "chore: daily prospective ledger update"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Fail the run when data refresh failed
+        if: steps.update.outcome == 'failure'
+        run: |
+          echo "run_daily.py failed; see prospective/status.json and automation_log.jsonl."
+          exit 1
