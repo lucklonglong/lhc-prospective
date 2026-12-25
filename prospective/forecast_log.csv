@@ -1,9 +1,17 @@
 ﻿registered_at,target_issue,target_date,model_id,target_type,forecast,baseline_probability,historical_exploratory_rate,role,result,settled_at,actual_numbers,actual_special
-2026-12-25T14:04:50+08:00,359,2026-12-25,B0,special_zodiac_six,"1,2,3,4,5,6",0.510204,0.510204,benchmark,pending,,,
-2026-12-25T14:04:50+08:00,359,2026-12-25,C6_cold85,special_zodiac_six,"1,3,4,7,8,9",0.510204,0.5406,primary_candidate,pending,,,
-2026-12-25T14:04:50+08:00,359,2026-12-25,T7_H2,any7_tail,0,0.471719,0.7006_in_H2,exploratory,pending,,,
-2026-12-25T14:04:50+08:00,359,2026-12-25,T7_new7input,any7_tail,6,0.553896,0.5846_all,exploratory,pending,,,
-2026-12-25T14:11:21+08:00,359,2026-12-25,ZFull26,any7_zodiac,6,0.471719,0.5754_in_2026,exploratory,pending,,,
-2026-12-25T14:11:21+08:00,359,2026-12-25,ZH2,any7_zodiac,5,0.471719,0.6215_in_H2,exploratory,pending,,,
-2026-12-25T14:11:21+08:00,359,2026-12-25,ZRecent,any7_zodiac,1,0.553896,0.6471_in_last3m,exploratory,pending,,,
-2026-12-25T14:11:21+08:00,359,2026-12-25,BZ_G1,any7_zodiac,1,0.553896,0.5663_all,benchmark,pending,,,
+2026-12-25T14:04:50+08:00,359,2026-12-25,B0,special_zodiac_six,"1,2,3,4,5,6",0.510204,0.510204,benchmark,miss,2026-12-26T01:01:53+08:00,11 12 46 19 25 30 20,20
+2026-12-25T14:04:50+08:00,359,2026-12-25,C6_cold85,special_zodiac_six,"1,3,4,7,8,9",0.510204,0.5406,primary_candidate,hit,2026-12-26T01:01:53+08:00,11 12 46 19 25 30 20,20
+2026-12-25T14:04:50+08:00,359,2026-12-25,T7_H2,any7_tail,0,0.471719,0.7006_in_H2,exploratory,hit,2026-12-26T01:01:53+08:00,11 12 46 19 25 30 20,20
+2026-12-25T14:04:50+08:00,359,2026-12-25,T7_new7input,any7_tail,6,0.553896,0.5846_all,exploratory,hit,2026-12-26T01:01:53+08:00,11 12 46 19 25 30 20,20
+2026-12-25T14:11:21+08:00,359,2026-12-25,ZFull26,any7_zodiac,6,0.471719,0.5754_in_2026,exploratory,hit,2026-12-26T01:01:53+08:00,11 12 46 19 25 30 20,20
+2026-12-25T14:11:21+08:00,359,2026-12-25,ZH2,any7_zodiac,5,0.471719,0.6215_in_H2,exploratory,miss,2026-12-26T01:01:53+08:00,11 12 46 19 25 30 20,20
+2026-12-25T14:11:21+08:00,359,2026-12-25,ZRecent,any7_zodiac,1,0.553896,0.6471_in_last3m,exploratory,hit,2026-12-26T01:01:53+08:00,11 12 46 19 25 30 20,20
+2026-12-25T14:11:21+08:00,359,2026-12-25,BZ_G1,any7_zodiac,1,0.553896,0.5663_all,benchmark,hit,2026-12-26T01:01:53+08:00,11 12 46 19 25 30 20,20
+2026-12-26T01:01:53+08:00,360,2026-12-26,B0,special_zodiac_six,"1,2,3,4,5,6",0.510204,0.510204,benchmark,pending,,,
+2026-12-26T01:01:53+08:00,360,2026-12-26,C6_cold85,special_zodiac_six,"1,3,4,7,8,9",0.510204,0.5406,primary_candidate,pending,,,
+2026-12-26T01:01:53+08:00,360,2026-12-26,T7_H2,any7_tail,2,0.553896,0.7006_in_H2,exploratory,pending,,,
+2026-12-26T01:01:53+08:00,360,2026-12-26,T7_new7input,any7_tail,4,0.553896,0.5846_all,exploratory,pending,,,
+2026-12-26T01:01:53+08:00,360,2026-12-26,ZFull26,any7_zodiac,8,0.471719,0.5754_in_2026,exploratory,pending,,,
+2026-12-26T01:01:53+08:00,360,2026-12-26,ZH2,any7_zodiac,8,0.471719,0.6215_in_H2,exploratory,pending,,,
+2026-12-26T01:01:53+08:00,360,2026-12-26,ZRecent,any7_zodiac,11,0.471719,0.6471_in_last3m,exploratory,pending,,,
+2026-12-26T01:01:53+08:00,360,2026-12-26,BZ_G1,any7_zodiac,1,0.553896,0.5663_all,benchmark,pending,,,
